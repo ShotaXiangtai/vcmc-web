@@ -5,9 +5,7 @@
 .vscode
 .wrangler
 .assetsignore
-.nojekyll
 wrangler.jsonc
 README.md
 LICENSE
-CNAME
 node_modules
