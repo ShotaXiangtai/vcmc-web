@@ -145,45 +145,66 @@
     <!-- 投票サイト -->
     <section class="section">
       <div class="container">
+        <!-- 投票サイトを新しいタブでまとめて開く（data-vote-link の付いたリンクだけ。準備中は開かない） -->
+        <div class="vote-toolbar reveal">
+          <p class="vote-toolbar-text"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>ボタンひとつで、投票サイトをまとめて新しいタブで開けます。</span></p>
+          <button type="button" class="btn btn--primary" id="vote-open-all"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="vote-open-label">すべて開く</span></button>
+        </div>
+        <p class="note vote-open-hint" id="vote-open-hint" role="status" hidden>ブラウザが 2 つ目以降のタブを止めました。ボタンを押すたびに次のサイトが開きます。アドレスバーに出るアイコンから、このサイトのポップアップを「常に許可」にすると、次からはまとめて開けます。</p>
+
         <div class="vote-grid reveal-stagger">
           <article class="vote-card">
-            <div class="vote-card-top">
-              <span class="tile-icon"><i class="fa-solid fa-check-to-slot" aria-hidden="true"></i></span>
+            <div class="vote-card-head">
+              <h2 class="vote-card-title">MinePortal</h2>
               <span class="vote-badge">+1pt / 24h</span>
             </div>
-            <h2 class="vote-card-title">MinePortal</h2>
-            <p class="vote-card-text">Minecraftサーバー検索ポータル。<b>投票すると +1ポイント</b>もらえます。24時間ごとに1回投票できます。</p>
-            <a class="btn btn--primary btn--lg btn--block" href="https://mineportal.jp/servers/cmpf2xg6n0000bjhx1xctqnmk" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+            <p class="vote-card-text">Minecraftサーバー検索ポータル。24時間ごとに1回投票できます。</p>
+            <a class="btn btn--primary btn--block" data-vote-link href="https://mineportal.jp/servers/cmpf2xg6n0000bjhx1xctqnmk" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
           </article>
 
           <article class="vote-card">
-            <div class="vote-card-top">
-              <span class="tile-icon"><i class="fa-solid fa-check-to-slot" aria-hidden="true"></i></span>
+            <div class="vote-card-head">
+              <h2 class="vote-card-title">McServ.org</h2>
               <span class="vote-badge">+1pt / 24h</span>
             </div>
-            <h2 class="vote-card-title">McServ.org</h2>
-            <p class="vote-card-text">Minecraftサーバー掲示板。<b>投票すると +1ポイント</b>もらえます。24時間ごとに1回投票できます。</p>
-            <a class="btn btn--primary btn--lg btn--block" href="https://mcserv.org/jp/servers/vcmc" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+            <p class="vote-card-text">Minecraftサーバー掲示板。24時間ごとに1回投票できます。</p>
+            <a class="btn btn--primary btn--block" data-vote-link href="https://mcserv.org/jp/servers/vcmc" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
           </article>
 
           <article class="vote-card">
-            <div class="vote-card-top">
-              <span class="tile-icon"><i class="fa-solid fa-check-to-slot" aria-hidden="true"></i></span>
+            <div class="vote-card-head">
+              <h2 class="vote-card-title">MaikuraLink</h2>
               <span class="vote-badge">+1pt / 毎日</span>
             </div>
-            <h2 class="vote-card-title">MaikuraLink</h2>
-            <p class="vote-card-text">Minecraftサーバー掲載サイト。<b>投票すると +1ポイント</b>もらえます。1日1回投票できます（毎日リセット）。投票には Google などのアカウントでのログインが必要です。</p>
-            <a class="btn btn--primary btn--lg btn--block" href="https://maikura.link/servers/0a9f88f1-924b-4c29-a625-606cbe36c06a" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+            <p class="vote-card-text">Minecraftサーバー掲載サイト。1日1回（毎日リセット）。Google などのアカウントでのログインが必要です。</p>
+            <a class="btn btn--primary btn--block" data-vote-link href="https://maikura.link/servers/0a9f88f1-924b-4c29-a625-606cbe36c06a" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
           </article>
 
           <article class="vote-card">
-            <div class="vote-card-top">
-              <span class="tile-icon"><i class="fa-solid fa-check-to-slot" aria-hidden="true"></i></span>
+            <div class="vote-card-head">
+              <h2 class="vote-card-title">MineServer.jp</h2>
               <span class="vote-badge">+1pt</span>
             </div>
-            <h2 class="vote-card-title">MineServer.jp</h2>
-            <p class="vote-card-text">日本のMinecraftサーバーリスト。<b>投票すると +1ポイント</b>もらえます。投票には、メールアドレスで登録したアカウントでのログインが必要です。</p>
-            <a class="btn btn--primary btn--lg btn--block" href="https://mineserver.jp/servers/8005af11-e8d5-422f-a9d5-64b7d2b601fa" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+            <p class="vote-card-text">日本のMinecraftサーバーリスト。メールアドレスで登録したアカウントでのログインが必要です。</p>
+            <a class="btn btn--primary btn--block" data-vote-link href="https://mineserver.jp/servers/8005af11-e8d5-422f-a9d5-64b7d2b601fa" target="_blank" rel="noopener">投票する<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="vote-card vote-card--soon">
+            <div class="vote-card-head">
+              <h2 class="vote-card-title">Coming Soon</h2>
+              <span class="vote-badge">+1pt</span>
+            </div>
+            <p class="vote-card-text">新しい投票サイトを準備中です。</p>
+            <span class="btn btn--block" aria-disabled="true">準備中</span>
+          </article>
+
+          <article class="vote-card vote-card--soon">
+            <div class="vote-card-head">
+              <h2 class="vote-card-title">Coming Soon</h2>
+              <span class="vote-badge">+1pt</span>
+            </div>
+            <p class="vote-card-text">新しい投票サイトを準備中です。</p>
+            <span class="btn btn--block" aria-disabled="true">準備中</span>
           </article>
         </div>
       </div>
@@ -357,5 +378,43 @@
   <button class="back-to-top" id="back-to-top" type="button" aria-label="ページトップへ">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
+  <script>
+    // ── 投票サイトをまとめて開く ──
+    // ブラウザは 1 回のクリックで新しいタブを 1 つしか開かせないことが多い（ポップアップブロック）。
+    // 止められたら、残りを覚えておき、ボタンを押すたびに次の 1 つを開く
+    (() => {
+      const button = document.getElementById('vote-open-all');
+      const hint = document.getElementById('vote-open-hint');
+      if (!button) return;
+      const t = (s, v) => (window.vcmcT ? window.vcmcT(s, v) : s);
+      const label = button.querySelector('.vote-open-label');
+      let queue = [];
+      let opened = 0;
+
+      // noopener を付けると成功しても null が返り、止められたか分からないので、開いてから opener を外す
+      const openTab = (url) => {
+        const win = window.open(url, '_blank');
+        if (!win) return false;
+        try { win.opener = null; } catch { /* 別のサイトなので触れなくてもよい */ }
+        return true;
+      };
+
+      button.addEventListener('click', () => {
+        if (!queue.length) {
+          queue = [...document.querySelectorAll('.vote-grid a[data-vote-link]')].map((a) => a.href);
+          opened = 0;
+        }
+        while (queue.length && openTab(queue[0])) {
+          queue.shift();
+          opened++;
+        }
+        hint.hidden = queue.length === 0;
+        label.textContent = queue.length ? t('次を開く（あと {n}）', { n: queue.length }) : t('すべて開く');
+        if (!queue.length && window.vcmcToast) {
+          window.vcmcToast(t('投票サイトを開きました'), t('{n} 件のサイトを新しいタブで開きました。', { n: opened }));
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
