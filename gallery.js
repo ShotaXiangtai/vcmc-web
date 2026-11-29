@@ -11,6 +11,9 @@
  * ・サムネイルを押すと、そのページの #lightbox で大きく表示する（← → キー・スワイプで前後、Esc で閉じる）
  */
 window.VCMC_GALLERY = [
+  'blossom-mansion',
+  'night-flower-path',
+  'stone-manor',
   'hydrangea-garden',
   'glow-berry-cave',
   'glass-dome-garden',
