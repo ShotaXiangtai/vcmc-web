@@ -8,9 +8,11 @@ Simple Voice Chat 対応の Minecraft サーバー **VoiceMC**（[https://www.vc
 - `rules.html` — サーバールール・禁止事項・配信ガイドライン（ゲーム内 `/rules` プラグインとも連携）
 - `commands.html` — コマンドガイド（基本コマンド、Bolt 保護、配信・撮影ステータス、投票コマンド、許可 Mod 案内）
 - `vote.html` — 投票案内・投票ショップの使い方
+- `gallery.html` — ギャラリー（スクリーンショットを全部並べるページ。トップの「もっと見る」から開く）
 - `404.html` — カスタム 404 エラーページ
 - `style.css` — 全体スタイルシート（デザインコンセプト「Night Broadcast」、昼 / 夜テーマ対応、レスポンシブデザイン）
 - `main.js` — 共通スクリプト（テーマ切替、モバイルナビゲーション、タブ切替、スクロールアニメーション、クリックでコピー）
+- `gallery.js` — ギャラリーの画像の一覧（`VCMC_GALLERY`）と、サムネイルの並べ方・拡大表示（トップと `gallery.html` で使う）
 - `i18n.js` — 多言語対応（英語・简体中文・繁體中文（台灣）・繁體中文（香港）の翻訳表と、翻訳を当てる処理）
 - `images/` — アイコンおよびスクリーンショットの元画像（PNG）
 - `images/opt/` — サイト表示用に軽量化した画像（スクリーンショットの AVIF 版 `*-960.avif` / `*-1920.avif`、ロゴ `logo-mark.avif`、ステータス欄のアイコン `icon-192.avif`）。
@@ -24,7 +26,8 @@ Simple Voice Chat 対応の Minecraft サーバー **VoiceMC**（[https://www.vc
 
 1. 元画像を `images/名前.png` に置く
 2. 軽量版を `images/opt/名前-1920.avif`（横 1920px、画質 55）と `images/opt/名前-960.avif`（横 960px、画質 50）として作る
-3. `index.html` 下部の `galleryImages` に `'名前'` を足す（ギャラリーには毎回ランダムに 6 枚出ます）
+3. `gallery.js` の `VCMC_GALLERY` の先頭に `'名前'` を足す（新しいものが上）。
+   トップのギャラリーには毎回ランダムに 6 枚、`gallery.html` には全部が出ます。トップの「もっと見る（全 N 枚）」の枚数も自動で変わります
 
 軽量版を作らずに `'images/ファイル名.png'` のようにパスを書いても表示されますが、重くなります。
 

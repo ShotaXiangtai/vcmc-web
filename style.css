@@ -1175,6 +1175,35 @@ p { text-wrap: pretty; }
   color: var(--muted);
   border: 1px dashed var(--line-strong);
 }
+/* トップページのギャラリーの下の「もっと見る」 */
+.gallery-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+/* gallery.html：全部の画像を同じ大きさ（16:9）で並べる。広い画面は 3 列、それより狭いと 2 列 */
+.gallery--all { grid-auto-rows: auto; }
+.gallery--all .gallery-item,
+.gallery--all .gallery-item:first-child,
+.gallery--all .gallery-item:last-child:nth-child(even) {
+  grid-column: auto;
+  grid-row: auto;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+@media (max-width: 1024px) {
+  .gallery--all { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.gallery-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 20px;
+}
+.gallery-count { font-size: 14.5px; color: var(--muted); }
 
 /* ── Support / Donation ───────────────────────────────────────────────── */
 .support-grid {

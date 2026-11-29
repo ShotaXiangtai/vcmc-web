@@ -144,6 +144,18 @@ window.VCMC_I18N_ROWS = [
 
   ['サーバーの様子', 'Around the server', '服务器一览', '伺服器一覽'],
   ['WebMapでワールドを見る', 'Explore the world on WebMap', '在 WebMap 上查看世界', '在 WebMap 上查看世界'],
+  ['もっと見る（全 {n} 枚）', 'See more ({n} in total)', '查看更多（共 {n} 张）', '查看更多（共 {n} 張）'],
+  ['もっと見る', 'See more', '查看更多', '查看更多'],
+  // ── ギャラリー（gallery.html） ──
+  ['ギャラリー | VoiceMC', 'Gallery | VoiceMC', '图库 | VoiceMC', '圖庫 | VoiceMC'],
+  ['VoiceMCサーバーで撮ったスクリーンショットのギャラリー。', 'A gallery of screenshots taken on the VoiceMC server.', '在 VoiceMC 服务器拍摄的截图图库。', '在 VoiceMC 伺服器拍攝的截圖圖庫。'],
+  ['ギャラリー', 'Gallery', '图库', '圖庫'],
+  ['VoiceMCのサーバーで撮ったスクリーンショットです。画像を押すと大きく表示されます。',
+    'Screenshots taken on the VoiceMC server. Click or tap an image to enlarge it.',
+    '在 VoiceMC 服务器拍摄的截图。点击图片即可放大查看。',
+    '在 VoiceMC 伺服器拍攝的截圖。點擊圖片即可放大檢視。',
+    '在 VoiceMC 伺服器拍攝的截圖。按一下圖片即可放大查看。'],
+  ['全 {n} 枚', '{n} screenshots', '共 {n} 张', '共 {n} 張'],
   ['スクリーンショット {n} を拡大表示', 'Enlarge screenshot {n}', '放大截图 {n}', '放大截圖 {n}'],
   ['サーバースクリーンショット {n}', 'Server screenshot {n}', '服务器截图 {n}', '伺服器截圖 {n}'],
   ['スクリーンショットは近日公開予定です。', 'Screenshots coming soon.', '截图即将公开。', '截圖即將公開。'],

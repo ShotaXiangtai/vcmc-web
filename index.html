@@ -79,6 +79,7 @@
   <link rel="stylesheet" href="style.css" />
   <script src="i18n.js" defer></script>
   <script src="main.js" defer></script>
+  <script src="gallery.js" defer></script>
   <meta name="cf-2fa-verify" content="zrxlwwlhc2qu07q9">
 </head>
 <body class="has-hero">
@@ -98,6 +99,7 @@
           <li><a href="rules.html">ルール</a></li>
           <li><a href="commands.html">コマンド</a></li>
           <li><a href="vote.html">投票</a></li>
+          <li><a href="gallery.html">ギャラリー</a></li>
           <li><a href="https://wiki.vcmc.jp/" target="_blank" rel="noopener">Wiki</a></li>
           <li class="nav-mobile-cta">
             <a class="btn btn--primary btn--block" href="https://discord.gg/UC7Zgvkps8" target="_blank" rel="noopener"><i class="fa-brands fa-discord" aria-hidden="true"></i>Discordに参加</a>
@@ -401,7 +403,10 @@
           </div>
           <a class="section-link" href="https://map.vcmc.jp/" target="_blank" rel="noopener">WebMapでワールドを見る<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
         </div>
-        <div class="gallery reveal-stagger" id="screenshot-grid"></div>
+        <div class="gallery reveal-stagger" id="screenshot-grid" data-gallery="random" data-gallery-count="6" data-gallery-first-sizes="(min-width: 1280px) 800px, (min-width: 601px) 66vw, 100vw"></div>
+        <div class="gallery-more reveal">
+          <a class="btn btn--ghost" href="gallery.html"><span data-gallery-count-label="もっと見る（全 {n} 枚）">もっと見る</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
       </div>
     </section>
 
@@ -471,6 +476,7 @@
             <li><a href="rules.html">ルール</a></li>
             <li><a href="commands.html">コマンド</a></li>
             <li><a href="vote.html">投票</a></li>
+            <li><a href="gallery.html">ギャラリー</a></li>
           </ul>
         </nav>
         <nav class="footer-col" aria-label="外部リンク">
@@ -567,118 +573,6 @@
     document.addEventListener('DOMContentLoaded', () => {
       fetchServerStatus();
       setInterval(fetchServerStatus, 30_000);
-    });
-
-    // ── ギャラリー ──
-    // ・軽量版（images/opt/名前-960.avif と 名前-1920.avif）がある画像は「名前」だけを書きます
-    // ・新しく画像を追加するときは images/ に置いて 'images/ファイル名.png' のようにパスを書けば表示されます
-    const galleryImages = [
-      'bamboo-pagoda',
-      'castle-dusk',
-      'tower-sunset',
-      'cherry-street',
-      'night-dragon',
-      'night-sky-tower',
-      'night-sky-tower-2',
-      'night-market',
-      'night-market-2',
-      'night-temple',
-      'castle-sunset',
-      'night-airships',
-      'hydrangea-garden',
-      'glow-berry-cave',
-      'glass-dome-garden',
-      'nether-portal',
-      'dragon-statue',
-      'wooden-tunnel',
-      'farmhouse',
-      'cherry-veranda',
-      'stone-arch-bridge',
-      'happy-ghast',
-      'modern-library',
-      'sky-island-statue',
-      'white-room',
-      'cherry-blossom-garden',
-      'players-on-grass',
-    ];
-
-    function gallerySrc(item) {
-      if (/\.(png|jpe?g|webp|gif|avif)$/i.test(item)) return { thumb: item, full: item, srcset: '' };
-      const base = `images/opt/${item}`;
-      return { thumb: `${base}-960.avif`, full: `${base}-1920.avif`, srcset: `${base}-960.avif 960w, ${base}-1920.avif 1920w` };
-    }
-
-    let lbImages = [];
-    let lbCurrent = 0;
-    let lbLastFocus = null;
-
-    function renderGallery() {
-      const grid = document.getElementById('screenshot-grid');
-      if (!galleryImages.length) {
-        grid.innerHTML = `<p class="gallery-empty">${t('スクリーンショットは近日公開予定です。')}</p>`;
-        return;
-      }
-      const picked = [...galleryImages].sort(() => Math.random() - 0.5).slice(0, 6).map(gallerySrc);
-      lbImages = picked.map(p => p.full);
-      picked.forEach((p, i) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'gallery-item';
-        btn.setAttribute('aria-label', t('スクリーンショット {n} を拡大表示', { n: i + 1 }));
-        const img = document.createElement('img');
-        if (p.srcset) {
-          img.srcset = p.srcset;
-          img.sizes = i === 0
-            ? '(min-width: 1280px) 800px, (min-width: 601px) 66vw, 100vw'
-            : '(min-width: 1280px) 400px, (min-width: 601px) 33vw, 50vw';
-        }
-        img.src = p.thumb;
-        img.alt = '';
-        img.loading = 'lazy';
-        img.decoding = 'async';
-        btn.appendChild(img);
-        btn.addEventListener('click', () => openLightbox(i));
-        grid.appendChild(btn);
-      });
-    }
-    document.addEventListener('DOMContentLoaded', renderGallery);
-
-    // ── ライトボックス ──
-    const lightbox  = document.getElementById('lightbox');
-    const lbImg     = document.getElementById('lightbox-img');
-    const lbCounter = document.getElementById('lightbox-counter');
-    const lbClose   = document.getElementById('lightbox-close');
-
-    function showLightboxImage(index) {
-      lbCurrent = index;
-      lbImg.src = lbImages[index];
-      lbImg.alt = t('サーバースクリーンショット {n}', { n: index + 1 });
-      lbCounter.textContent = `${index + 1} / ${lbImages.length}`;
-    }
-    function openLightbox(index) {
-      lbLastFocus = document.activeElement;
-      showLightboxImage(index);
-      lightbox.classList.add('is-open');
-      document.body.style.overflow = 'hidden';
-      lbClose.focus();
-    }
-    function closeLightbox() {
-      lightbox.classList.remove('is-open');
-      document.body.style.overflow = '';
-      if (lbLastFocus) lbLastFocus.focus();
-    }
-    function lbNext() { showLightboxImage((lbCurrent + 1) % lbImages.length); }
-    function lbPrev() { showLightboxImage((lbCurrent - 1 + lbImages.length) % lbImages.length); }
-
-    lbClose.addEventListener('click', closeLightbox);
-    document.getElementById('lightbox-next').addEventListener('click', lbNext);
-    document.getElementById('lightbox-prev').addEventListener('click', lbPrev);
-    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
-    document.addEventListener('keydown', e => {
-      if (!lightbox.classList.contains('is-open')) return;
-      if (e.key === 'Escape')     closeLightbox();
-      if (e.key === 'ArrowRight') lbNext();
-      if (e.key === 'ArrowLeft')  lbPrev();
     });
 
     // ── イースターエッグ ──
