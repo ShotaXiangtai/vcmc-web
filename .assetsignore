@@ -1,0 +1,13 @@
+# サイトに出さないファイル（リポジトリの管理用）。書き方は .gitignore と同じ
+.git
+.github
+.gitignore
+.vscode
+.wrangler
+.assetsignore
+.nojekyll
+wrangler.jsonc
+README.md
+LICENSE
+CNAME
+node_modules

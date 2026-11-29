@@ -1,0 +1,17 @@
+// www.vcmc.jp を Cloudflare（Workers の静的アセット＝今の Cloudflare Pages）で公開する設定。
+// main に push すると、GitHub Actions（.github/workflows/deploy.yml）が `wrangler deploy` で公開する。
+// 手元から公開するとき: npx wrangler@4 deploy
+{
+  "name": "vcmc-web",
+  // Cloudflare のアカウント（公開されても困らない番号）
+  "account_id": "80d3e52b6dc7cc3455e45800d07edefd",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    // リポジトリのファイルをそのまま公開する（サイトに出さないファイルは .assetsignore に書く）
+    "directory": "./",
+    // 無いページは 404.html を 404 で返す
+    "not_found_handling": "404-page",
+    // /vote.html は /vote に転送し、/vote で vote.html を返す（どちらの URL でも開ける）
+    "html_handling": "auto-trailing-slash"
+  }
+}

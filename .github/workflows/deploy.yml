@@ -1,0 +1,37 @@
+# main に push されたら、Cloudflare（Workers の静的アセット＝今の Cloudflare Pages）に公開する。
+# 公開の設定は wrangler.jsonc、サイトに出さないファイルは .assetsignore。
+# リポジトリの Secrets に CLOUDFLARE_API_TOKEN が無いあいだは、公開を飛ばす（失敗にはしない）
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # Actions タブから手動でも実行できる
+
+permissions:
+  contents: read
+
+# 公開が重なったら順番に（途中のものは取り消さない）
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Cloudflare に公開
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: npx --yes wrangler@4.169.0 deploy
+
+      - name: API トークンが無いので Cloudflare への公開を飛ばす
+        if: env.CLOUDFLARE_API_TOKEN == ''
+        run: echo "::warning::リポジトリの Secrets に CLOUDFLARE_API_TOKEN が無いので、Cloudflare への公開を飛ばしました"

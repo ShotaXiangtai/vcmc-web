@@ -3,3 +3,6 @@
 Thumbs.db
 Desktop.ini
 *.log
+
+# wrangler の作業用フォルダ
+.wrangler/
