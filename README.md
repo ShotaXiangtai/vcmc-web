@@ -12,13 +12,21 @@ Simple Voice Chat 対応の Minecraft サーバー **VoiceMC**（[https://www.vc
 - `style.css` — 全体スタイルシート（デザインコンセプト「Night Broadcast」、昼 / 夜テーマ対応、レスポンシブデザイン）
 - `main.js` — 共通スクリプト（テーマ切替、モバイルナビゲーション、タブ切替、スクロールアニメーション、クリックでコピー）
 - `i18n.js` — 多言語対応（英語・简体中文・繁體中文（台灣）・繁體中文（香港）の翻訳表と、翻訳を当てる処理）
-- `images/` — アイコンおよびギャラリー用スクリーンショット画像（元画像）
-- `images/opt/` — サイト表示用に軽量化した画像（スクリーンショットの WebP 版 `*-960.webp` / `*-1920.webp`、ロゴ、ファビコン）
+- `images/` — アイコンおよびスクリーンショットの元画像（PNG）
+- `images/opt/` — サイト表示用に軽量化した画像（スクリーンショットの AVIF 版 `*-960.avif` / `*-1920.avif`、ロゴ `logo-mark.avif`、ステータス欄のアイコン `icon-192.avif`）。
+  ファビコン `favicon-192.png` と iOS のホーム画面用 `apple-touch-icon.png` は、AVIF に対応していないので PNG のまま
 
 ## 画像の追加 (Adding images)
 
-ギャラリーに画像を追加するときは、`images/` に画像を置き、`index.html` 下部の `galleryImages` に `'images/ファイル名.png'` のようにパスを追加してください。
-軽量版を `images/opt/名前-960.webp` と `images/opt/名前-1920.webp` として用意した場合は、`'名前'` だけを書くとそちらが使われます。
+画像の名前は、写っているものが分かる英語の小文字とハイフン（例: `castle-sunset`、`night-market-2`）にします。日本語や全角文字、撮影日時だけの名前は使いません。
+
+ギャラリーに画像を追加するときは、次のようにします。
+
+1. 元画像を `images/名前.png` に置く
+2. 軽量版を `images/opt/名前-1920.avif`（横 1920px、画質 55）と `images/opt/名前-960.avif`（横 960px、画質 50）として作る
+3. `index.html` 下部の `galleryImages` に `'名前'` を足す（ギャラリーには毎回ランダムに 6 枚出ます）
+
+軽量版を作らずに `'images/ファイル名.png'` のようにパスを書いても表示されますが、重くなります。
 
 ## 多言語対応 (Languages)
 
