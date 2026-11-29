@@ -1590,14 +1590,11 @@ p { text-wrap: pretty; }
 /* ── Vote（vote.html） ────────────────────────────────────────────────── */
 .vote-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
-/* 3 列だと狭い幅では 2 列にし、余った最後の 1 枚は横いっぱいに広げる */
-@media (max-width: 1100px) {
-  .vote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .vote-grid > .vote-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
-}
+/* サイトの数が奇数のときは、余った最後の 1 枚を横いっぱいに広げる */
+.vote-grid > .vote-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .vote-card {
   position: relative;
   display: flex;
