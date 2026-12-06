@@ -449,7 +449,7 @@ window.VCMC_I18N_ROWS = [
     '也可以從選單（<code class="kbd">/menu</code>）的「投票」開啟。',
     '也可以從選單（<code class="kbd">/menu</code>）的「投票」打開。'],
   ['確認できること', 'What you can check', '可以查看的内容', '可以查看的內容'],
-  ['詳しいコマンドは<a href="commands.html#vote">コマンドガイド</a>をご覧ください。', 'See the <a href="commands.html#vote">command guide</a> for more.', '更多命令请参阅<a href="commands.html#vote">命令指南</a>。', '更多指令請參閱<a href="commands.html#vote">指令指南</a>。'],
+  ['詳しいコマンドは<a href="https://wiki.vcmc.jp/?p=%E6%8A%95%E7%A5%A8" target="_blank" rel="noopener">Wiki の「投票」</a>をご覧ください。', 'See <a href="https://wiki.vcmc.jp/?p=%E6%8A%95%E7%A5%A8" target="_blank" rel="noopener">"Vote" on the Wiki</a> for more commands (in Japanese).', '更多命令请参阅<a href="https://wiki.vcmc.jp/?p=%E6%8A%95%E7%A5%A8" target="_blank" rel="noopener">Wiki 的「投票」页面</a>（日语）。', '更多指令請參閱<a href="https://wiki.vcmc.jp/?p=%E6%8A%95%E7%A5%A8" target="_blank" rel="noopener">Wiki 的「投票」頁面</a>（日語）。'],
   ['注意事項', 'Notes', '注意事项', '注意事項'],
   ['投票は各サイトで24時間に1回までです。', 'You can vote once every 24 hours on each site.', '每个网站每 24 小时只能投票一次。', '每個網站每 24 小時只能投票一次。'],
   ['投票後、ポイントが反映されない場合は時間を置いてから再度確認してください。', 'If your points don’t show up after voting, wait a while and check again.', '投票后若点数未到账，请稍等一段时间再确认。', '投票後若點數未入帳，請稍待一段時間再確認。', '投票後如積分未有更新，請稍後再查看。'],
