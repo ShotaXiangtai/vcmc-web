@@ -505,12 +505,6 @@ p { text-wrap: pretty; }
   to { transform: scale(1); }
 }
 .hero-content { max-width: 820px; }
-.hero-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 28px;
-}
 .hero-title {
   font-family: var(--font-display);
   font-weight: 400;
@@ -642,79 +636,6 @@ p { text-wrap: pretty; }
   color: var(--muted);
 }
 
-/* ヒーロー下部：スクロール表示とボイスイコライザー */
-.hero-bottom {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 30px;
-  pointer-events: none;
-}
-.hero-bottom .container {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
-}
-.hero-scroll {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  font-family: var(--font-pixel);
-  font-size: 16px;
-  letter-spacing: 0.2em;
-  color: rgba(255, 255, 255, 0.6);
-}
-.hero-scroll::after {
-  content: "";
-  width: 56px;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent) 0 50%, rgba(255, 255, 255, 0.2) 50% 100%);
-  background-size: 200% 100%;
-  animation: scrollLine 2.2s linear infinite;
-}
-@keyframes scrollLine {
-  from { background-position: 100% 0; }
-  to { background-position: -100% 0; }
-}
-.hero-eq {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  font-family: var(--font-pixel);
-  font-size: 16px;
-  letter-spacing: 0.16em;
-  color: rgba(255, 255, 255, 0.7);
-}
-.hero-eq-label { display: inline-flex; align-items: center; gap: 8px; }
-.hero-eq-label::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  background: var(--red);
-  animation: blink 1.4s steps(2, jump-none) infinite;
-}
-.hero-eq-bars {
-  display: flex;
-  align-items: flex-end;
-  gap: 3px;
-  height: 28px;
-}
-.hero-eq-bars i {
-  width: 4px;
-  height: 100%;
-  background: var(--accent);
-  transform-origin: bottom;
-  animation: eq 0.9s ease-in-out infinite alternate;
-}
-.hero-eq-bars i:nth-child(2n) { animation-duration: 1.2s; animation-delay: -0.3s; }
-.hero-eq-bars i:nth-child(3n) { animation-duration: 0.7s; animation-delay: -0.6s; }
-.hero-eq-bars i:nth-child(5n) { animation-duration: 1.4s; animation-delay: -0.9s; }
-.hero-eq-bars i:nth-child(7n) { animation-duration: 1s; animation-delay: -0.2s; }
-@keyframes eq {
-  from { transform: scaleY(0.12); }
-  to { transform: scaleY(1); }
-}
 @keyframes blink {
   50% { opacity: 0; }
 }
@@ -2309,7 +2230,6 @@ p { text-wrap: pretty; }
   .mod-panel { grid-template-columns: 1fr; }
   .cmd-list li { grid-template-columns: 1fr; padding: 16px 0; }
 
-  .hero-bottom { display: none; }
   .hero { padding-bottom: 64px; }
 }
 
@@ -2323,7 +2243,6 @@ p { text-wrap: pretty; }
   .hero::before {
     background: linear-gradient(0deg, rgba(6, 8, 13, 1) 0%, rgba(6, 8, 13, 0.86) 52%, rgba(6, 8, 13, 0.35) 100%);
   }
-  .hero-chips { margin-bottom: 20px; }
   .hero-lead br { display: none; }
   .server-card { grid-template-columns: 1fr; gap: 12px; padding: 14px; }
   .server-icon { display: none; }
