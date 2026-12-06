@@ -131,13 +131,6 @@ window.VCMC_I18N_ROWS = [
     '用來收集資源的世界，主世界、地獄、終界三個維度都有。每當 Minecraft 版本更新時都會重置。',
     '用來收集資源的世界，設有主世界、地獄及終界三個維度。每當 Minecraft 版本更新時均會重置。'],
   ['バージョン更新でリセット', 'Resets on version updates', '版本更新时重置', '版本更新時重置'],
-  ['村人をアンデッドの大群から守るミニゲームです。ウェーブごとにゾンビが増えて強くなり、ウェーブに上限はありません。どこまで生き残れるか挑戦しよう。',
-    'A minigame where you protect villagers from hordes of the undead. Every wave brings more and stronger zombies, and there’s no wave limit. How long can you survive?',
-    '保护村民免受亡灵大军侵袭的小游戏。每一波僵尸都会更多、更强，而且波数没有上限。来挑战你能坚持多久吧！',
-    '保護村民不受不死生物大軍侵襲的小遊戲。每一波殭屍都會更多、更強，而且波數沒有上限。來挑戰你能撐多久吧！',
-    '保護村民免受不死生物大軍侵襲的小遊戲。每一波殭屍都會更多、更強，而且波數沒有上限。來挑戰一下你能撐多久吧！'],
-  ['ミニゲーム', 'Minigame', '小游戏', '小遊戲'],
-
   ['サーバーの様子', 'Around the server', '服务器一览', '伺服器一覽'],
   ['WebMapでワールドを見る', 'Explore the world on WebMap', '在 WebMap 上查看世界', '在 WebMap 上查看世界'],
   ['もっと見る（全 {n} 枚）', 'See more ({n} in total)', '查看更多（共 {n} 张）', '查看更多（共 {n} 張）'],

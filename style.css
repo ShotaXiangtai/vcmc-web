@@ -993,7 +993,7 @@ p { text-wrap: pretty; }
 .hub-shot .chip--accent { color: var(--accent); background: rgba(6, 8, 13, 0.6); border-color: rgba(255, 181, 71, 0.5); }
 .servers-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 .srv {
@@ -1009,7 +1009,6 @@ p { text-wrap: pretty; }
 }
 .srv:hover { transform: translateY(-3px); }
 .srv--smp { --srv-color: var(--green); }
-.srv--vd { --srv-color: var(--red); }
 .srv .tile-icon { color: var(--srv-color); background: color-mix(in srgb, var(--srv-color) 14%, transparent); }
 .srv-top {
   display: flex;
