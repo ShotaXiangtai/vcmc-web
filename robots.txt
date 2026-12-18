@@ -1,0 +1,9 @@
+# www.vcmc.jp の robots.txt
+# Cloudflare の「robots.txt の管理」がオンのときは、この上に Cloudflare の設定が足されます。
+# AI のクローラーを止めるかどうかは、Cloudflare のダッシュボード（AI Crawl Control）で決めています。
+User-agent: *
+Allow: /
+
+Sitemap: https://www.vcmc.jp/sitemap.xml
+
+# AI 向けの案内（llms.txt）: https://www.vcmc.jp/llms.txt

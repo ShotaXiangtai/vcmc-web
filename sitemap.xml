@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 検索エンジン向けのページの一覧。ページを足したり消したりしたら、ここも直す（commands は Wiki へ転送するので入れない） -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.vcmc.jp/</loc>
+  </url>
+  <url>
+    <loc>https://www.vcmc.jp/rules</loc>
+  </url>
+  <url>
+    <loc>https://www.vcmc.jp/vote</loc>
+  </url>
+  <url>
+    <loc>https://www.vcmc.jp/gallery</loc>
+  </url>
+</urlset>

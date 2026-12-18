@@ -17,6 +17,12 @@ Simple Voice Chat 対応の Minecraft サーバー **VoiceMC**（[https://www.vc
 - `images/` — アイコンおよびスクリーンショットの元画像（PNG）
 - `images/opt/` — サイト表示用に軽量化した画像（スクリーンショットの AVIF 版 `*-960.avif` / `*-1920.avif`、ロゴ `logo-mark.avif`、ステータス欄のアイコン `icon-192.avif`）。
   ファビコン `favicon-192.png` と iOS のホーム画面用 `apple-touch-icon.png` は、AVIF に対応していないので PNG のまま
+  シェアしたときに出る画像 `og-castle-dusk-1200x630.jpg`（1200×630）も、X や Discord が AVIF を表示できないので JPEG
+- `robots.txt` / `sitemap.xml` — 検索エンジン向けの案内とページの一覧（ページを足したら `sitemap.xml` も直す。URL は `.html` を付けない形）
+- `llms.txt` — AI（ChatGPT・Claude・Perplexity などの検索）向けの、サーバーの説明とページの案内。サーバーの内容が変わったら、ここも直す
+- `_headers` — 返すときに足すヘッダー（`llms.txt` の文字コード）。このファイル自体は公開されない
+
+各ページの `<head>` には、`canonical`（`https://www.vcmc.jp/` の `.html` を付けない URL）と、シェア用の画像を書いています。トップには構造化データ（JSON-LD。運営・サイト・ゲームサーバー）もあります。
 
 ## 画像の追加 (Adding images)
 

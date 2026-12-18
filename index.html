@@ -4,14 +4,61 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>VoiceMC | 配信フレンドリーなボイスサーバー</title>
-  <meta name="description" content="Simple Voice Chat対応のMinecraftサーバー。配信者もリスナーも、誰でも参加OK。近接ボイスチャットでわいわい遊ぼう。" />
+  <meta name="description" content="Simple Voice Chat対応のMinecraft Java版サーバー（アドレス vcmc.jp）。配信者もリスナーも、誰でも参加OK。近接ボイスチャットでわいわい遊ぼう。" />
   <meta property="og:title" content="VoiceMC | 配信フレンドリーなボイスサーバー" />
-  <meta property="og:description" content="Simple Voice Chat対応のMinecraftサーバー。配信者もリスナーも、誰でも参加OK。近接ボイスチャットでわいわい遊ぼう。" />
+  <meta property="og:description" content="Simple Voice Chat対応のMinecraft Java版サーバー（アドレス vcmc.jp）。配信者もリスナーも、誰でも参加OK。近接ボイスチャットでわいわい遊ぼう。" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vcmc.jp/" />
+  <meta property="og:url" content="https://www.vcmc.jp/" />
+  <link rel="canonical" href="https://www.vcmc.jp/" />
+  <!-- 検索エンジンと AI 向けの構造化データ（運営・サイト・ゲームサーバー） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.vcmc.jp/#organization",
+        "name": "VoiceMC",
+        "url": "https://www.vcmc.jp/",
+        "logo": "https://www.vcmc.jp/images/opt/favicon-192.png",
+        "sameAs": [
+          "https://discord.gg/UC7Zgvkps8"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.vcmc.jp/#website",
+        "url": "https://www.vcmc.jp/",
+        "name": "VoiceMC",
+        "description": "Simple Voice Chat対応のMinecraft Java版サーバー（アドレス vcmc.jp）。配信者もリスナーも、誰でも参加OK。近接ボイスチャットでわいわい遊ぼう。",
+        "inLanguage": "ja",
+        "publisher": {
+          "@id": "https://www.vcmc.jp/#organization"
+        }
+      },
+      {
+        "@type": "GameServer",
+        "@id": "https://www.vcmc.jp/#server",
+        "name": "VoiceMC",
+        "url": "https://www.vcmc.jp/",
+        "description": "近接ボイスチャット（Simple Voice Chat）で話しながら遊べる、Minecraft Java 版のサバイバルサーバーです。サーバーアドレスは vcmc.jp。配信・動画投稿もできます。",
+        "image": "https://www.vcmc.jp/images/opt/og-castle-dusk-1200x630.jpg",
+        "game": {
+          "@type": "VideoGame",
+          "name": "Minecraft: Java Edition",
+          "url": "https://www.minecraft.net/"
+        }
+      }
+    ]
+  }
+  </script>
   <meta property="og:site_name" content="VoiceMC" />
   <meta property="og:locale" content="ja_JP" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://www.vcmc.jp/images/opt/og-castle-dusk-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VoiceMC のサーバーに建てられた、夕暮れのお城" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#06080d" />
   <link rel="icon" type="image/png" href="images/opt/favicon-192.png" />
   <link rel="apple-touch-icon" href="images/opt/apple-touch-icon.png" />
@@ -314,7 +361,7 @@
             <div class="tile-map-content">
               <span class="tile-icon"><i class="fa-solid fa-map" aria-hidden="true"></i></span>
               <h3 class="tile-title">ワールドマップ</h3>
-              <p class="tile-text">Bluemapによるリアルタイム3Dマップを公開中。ブラウザからいつでもワールドを確認できます</p>
+              <p class="tile-text">squaremapによるリアルタイムのマップを公開中。ブラウザからいつでもワールドを確認できます</p>
               <a class="btn btn--primary" href="https://map.vcmc.jp/" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>WebMapを開く<i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
             </div>
           </article>

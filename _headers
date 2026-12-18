@@ -1,0 +1,4 @@
+# 返すときに足すヘッダー（Cloudflare の静的アセットの書き方。このファイル自体は公開されない）
+# 日本語が文字化けしないように、文字コード（UTF-8）も付ける
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

@@ -1,0 +1,44 @@
+# VoiceMC
+
+> VoiceMC は、近接ボイスチャット（Simple Voice Chat）で話しながら遊べる、Minecraft Java 版のサバイバルサーバーです。サーバーアドレスは vcmc.jp。配信者も、リスナーも、純粋なサバイバル勢も、だれでも参加できます。配信・動画投稿もできます。
+
+VoiceMC is a Minecraft: Java Edition survival server built around proximity voice chat (the Simple Voice Chat mod). Server address: vcmc.jp. Everyone is welcome, and streaming or recording videos on the server is allowed. The site is in Japanese, with English and Chinese translations.
+
+## 参加のしかた
+
+- サーバーアドレス: vcmc.jp（Java 版だけ。統合版〈スマホ・Switch など〉では入れません）
+- Mod: メインワールドで遊ぶには Simple Voice Chat が必要です（入れずに参加するのはルール違反）。https://modrinth.com/plugin/simple-voice-chat
+- 公式 Discord: https://discord.gg/UC7Zgvkps8 （参加は必須ではありませんが、お知らせや質問のためにおすすめしています）
+- 対応しているバージョンは、公式サイトのサーバーの状態の表示で確かめてください
+- くわしい手順: https://wiki.vcmc.jp/?p=%E3%81%AF%E3%81%98%E3%82%81%E3%81%8B%E3%81%9F
+
+## ワールド
+
+- ハブ（ロビー）: NPC から行き先を選んで移動します。`/hub` でいつでも戻れます
+- メインワールド: 建築や冒険を自由に楽しむサバイバルのワールドです。`/main`
+- 資源ワールド: 資源集めのためのワールドです（オーバーワールド・ネザー・エンド）。Minecraft のバージョンが上がるときにリセットされます。`/resource`
+
+## 特徴
+
+- 近接ボイスチャット: 近くの人ははっきり、遠くの人は小さく聞こえ、範囲の外の人には聞こえません
+- 配信・録画: 配信中は `/stream on`、録画中は `/rec on` で、まわりの人に知らせられます
+- Web マップ: squaremap で、ワールドをブラウザから見られます。https://map.vcmc.jp/
+- 投票: 投票サイトで VoiceMC に投票するとポイントがもらえ、ゲームの中の投票ショップ（`/vote shop`）で特典と交換できます（例: エンダーチェストの枠 +1 が 70 ポイント）
+
+## ページ
+
+- [トップ](https://www.vcmc.jp/): サーバーの紹介・参加のしかた・ワールド・問い合わせ先
+- [ルール＆ガイドライン](https://www.vcmc.jp/rules): 禁止事項（荒らし・チート・合意のない PvP・外部のボイスチャットでの会話など）と、プレイのマナー
+- [投票サイト](https://www.vcmc.jp/vote): 投票できるサイトの一覧と、ポイント・投票ショップの使い方
+- [ギャラリー](https://www.vcmc.jp/gallery): サーバーで撮ったスクリーンショット
+
+## 関連するサイト
+
+- [VoiceMC Wiki](https://wiki.vcmc.jp/): 遊び方・コマンド・ルール・よくある質問を、プレイヤーみんなでまとめた Wiki。AI 向けの案内は https://wiki.vcmc.jp/llms.txt
+- [よくある質問](https://wiki.vcmc.jp/?p=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F)
+- [コマンド一覧](https://wiki.vcmc.jp/?p=%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7)
+
+## 問い合わせ
+
+- ふつうの質問やサポート: 公式 Discord のスレッドへ
+- 座標や個人情報を含む内容・異議申し立て・寄付: Discord の @ShusakuNamiki へ DM
