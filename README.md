@@ -21,6 +21,9 @@ Simple Voice Chat 対応の Minecraft サーバー **VoiceMC**（[https://www.vc
 - `robots.txt` / `sitemap.xml` — 検索エンジン向けの案内とページの一覧（ページを足したら `sitemap.xml` も直す。URL は `.html` を付けない形）
 - `llms.txt` — AI（ChatGPT・Claude・Perplexity などの検索）向けの、サーバーの説明とページの案内。サーバーの内容が変わったら、ここも直す
 - `_headers` — 返すときに足すヘッダー（`llms.txt` の文字コード）。このファイル自体は公開されない
+- `cb18db89ddc9f8c50471bdf5725c8df8.txt` — IndexNow のキー（公開して使うもの）。公開のたびに Actions が、サイトマップの URL を IndexNow（Bing・Yandex・Seznam・Naver など）に知らせる
+
+トップの `<head>` の `yandex-verification`・`seznam-wmt` は、Yandex Webmaster・Seznam Webmaster でサイトの持ち主だと確かめるための印です（消すと確認が外れます）。Google と Bing は、vcmc.jp 全体を Search Console・Bing Webmaster Tools に登録してあります。
 
 各ページの `<head>` には、`canonical`（`https://www.vcmc.jp/` の `.html` を付けない URL）と、シェア用の画像を書いています。トップには構造化データ（JSON-LD。運営・サイト・ゲームサーバー）もあります。
 
