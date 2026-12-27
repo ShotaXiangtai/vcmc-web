@@ -8,6 +8,7 @@ Simple Voice Chat 対応の Minecraft サーバー **VoiceMC**（[https://www.vc
 - `rules.html` — サーバールール・禁止事項・配信ガイドライン（ゲーム内 `/rules` プラグインとも連携）
 - `commands.html` — Wiki の「コマンド一覧」へ転送するだけのページ（古いリンクのため）。コマンドの一覧は Wiki で管理し、ナビやフッターの「コマンド」も Wiki を開く
 - `vote.html` — 投票案内・投票ショップの使い方
+- `screen.html` — スクリーンの Mod（vcmc-screen）の配布ページ。Mod は `files/` に置く（利用条件は jar の中の `LICENSE.txt`。このリポジトリの MIT ライセンスの対象ではない）。Mod を更新したら、ファイルとページの版・リンクを直す
 - `gallery.html` — ギャラリー（スクリーンショットを全部並べるページ。トップの「もっと見る」から開く）
 - `404.html` — カスタム 404 エラーページ
 - `style.css` — 全体スタイルシート（デザインコンセプト「Night Broadcast」、昼 / 夜テーマ対応、レスポンシブデザイン）
