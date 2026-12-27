@@ -2,3 +2,8 @@
 # 日本語が文字化けしないように、文字コード（UTF-8）も付ける
 /llms.txt
   Content-Type: text/plain; charset=utf-8
+
+# シアターの Mod の版（ボイスたんが 30 分ごとに読む）。古いものを返さないように、毎回確かめさせる
+/files/screen-mod.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: no-cache

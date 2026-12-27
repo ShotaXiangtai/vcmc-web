@@ -1,0 +1,12 @@
+{
+  "version": "1.3.0",
+  "file": "vcmc-screen-mod-1.3.0.jar",
+  "released": "2026-12-27",
+  "minecraft": "26.3",
+  "page": "https://www.vcmc.jp/screen",
+  "breaking": false,
+  "notes": [
+    "プライベートシアター（/room）と、映画館の 2 番スクリーンに対応",
+    "素手で空中を右クリックしても、スクリーンの画面が開くように直しました"
+  ]
+}
