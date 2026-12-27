@@ -471,7 +471,7 @@ window.VCMC_I18N_ROWS = [
   ['スクリーンの Mod', 'Screen mod', '屏幕模组', '螢幕模組'],
   ['YouTube をみんなで見る', 'Watch YouTube together', '一起看 YouTube', '一起看 YouTube'],
   ['VoiceMC のスクリーンに映る YouTube を見るための、無料の Mod です（Minecraft 26.3・Fabric）。', 'A free mod for watching YouTube on the screens in VoiceMC (Minecraft 26.3, Fabric).', '用来在 VoiceMC 的屏幕上观看 YouTube 的免费模组（Minecraft 26.3、Fabric）。', '用來在 VoiceMC 的螢幕上觀看 YouTube 的免費模組（Minecraft 26.3、Fabric）。'],
-  ['スクリーンは、VoiceMC に近日追加する予定です。Mod は先に入れておけます。', 'Screens are coming to VoiceMC soon. You can install the mod ahead of time.', '屏幕即将在 VoiceMC 推出，可以先安装模组。', '螢幕即將在 VoiceMC 推出，可以先安裝模組。'],
+  ['ゲームの中の映画館（/theater）と、自分だけのプライベートシアター（/room）で使えます。', 'Use it in the in-game movie theater (/theater) and in your own private theater (/room).', '可在游戏内的电影院（/theater）和自己的私人影院（/room）中使用。', '可在遊戲內的電影院（/theater）和自己的私人影院（/room）中使用。'],
   ['VoiceMC が作った Mod です。下の 2 つも必要です。', 'The mod made by VoiceMC. You also need the two below.', 'VoiceMC 制作的模组。还需要下面两个。', 'VoiceMC 製作的模組。還需要下面兩個。'],
   ['ダウンロード', 'Download', '下载', '下載'],
   ['必須', 'Required', '必需', '必需'],
