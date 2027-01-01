@@ -1,12 +1,12 @@
 {
-  "version": "1.5.1",
-  "file": "vcmc-screen-mod-1.5.1.jar",
+  "version": "1.6.0",
+  "file": "vcmc-screen-mod-1.6.0.jar",
   "released": "2027-01-01",
   "minecraft": "26.3",
   "page": "https://www.vcmc.jp/screen",
   "breaking": false,
   "notes": [
-    "配信（生放送）が映らないことがあるのを直しました",
-    "「配信を Edge で映す」がオンのとき、Edge が一度止まっても、数秒後にもう一度つなぎ直します"
+    "Rinku を Mod の中に入れました。これからは、この Mod と Fabric API の 2 つだけで使えます",
+    "前から Rinku を入れている人は、そのままでも大丈夫です（消してもかまいません）"
   ]
 }
