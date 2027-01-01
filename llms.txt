@@ -8,6 +8,7 @@ VoiceMC is a Minecraft: Java Edition survival server built around proximity voic
 
 - サーバーアドレス: vcmc.jp（Java 版だけ。統合版〈スマホ・Switch など〉では入れません）
 - Mod: メインワールドで遊ぶには Simple Voice Chat が必要です（入れずに参加するのはルール違反）。https://modrinth.com/plugin/simple-voice-chat
+- 必須 Mod（Minecraft 26.3・Fabric）: Fabric Loader・Fabric API・Simple Voice Chat・VoiceMC Screen（ゲームの中のスクリーンで YouTube をみんなで見る Mod。https://www.vcmc.jp/screen ）。一覧は https://www.vcmc.jp/#mods
 - 公式 Discord: https://discord.vcmc.jp （参加は必須ではありませんが、お知らせや質問のためにおすすめしています）
 - 対応しているバージョンは、公式サイトのサーバーの状態の表示で確かめてください
 - くわしい手順: https://wiki.vcmc.jp/?p=%E3%81%AF%E3%81%98%E3%82%81%E3%81%8B%E3%81%9F
