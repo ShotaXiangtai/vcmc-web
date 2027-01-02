@@ -3,7 +3,8 @@
 /llms.txt
   Content-Type: text/plain; charset=utf-8
 
-# シアターの Mod の版（ボイスたんが 30 分ごとに読む）。古いものを返さないように、毎回確かめさせる
+# VoiceMC Mod の最新バージョン（ボイスたんが 30 分ごとに読む・Mod の紹介サイト mod.vcmc.jp も読む）。古いものを返さないように、毎回確認させる
 /files/screen-mod.json
   Content-Type: application/json; charset=utf-8
   Cache-Control: no-cache
+  Access-Control-Allow-Origin: https://mod.vcmc.jp
