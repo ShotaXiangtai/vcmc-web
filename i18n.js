@@ -474,6 +474,8 @@ window.VCMC_I18N_ROWS = [
   ['Fabric のサイトを開く', 'Open the Fabric site', '打开 Fabric 网站', '開啟 Fabric 網站'],
   ['近くの人と声で話すための Mod です。26.3 の Fabric 版を選んでください。', 'Lets you talk by voice with players nearby. Choose the Fabric version for 26.3.', '用来和附近的人语音交谈的模组。请选择 26.3 的 Fabric 版。', '用來和附近的人語音交談的模組。請選擇 26.3 的 Fabric 版。'],
   ['ゲームの中のスクリーンで YouTube をみんなで見たり、配信モード・スクショモードを使ったりするための Mod です。', 'Lets you watch YouTube together on the in-game screens, and adds stream mode and screenshot mode.', '用来在游戏内的屏幕上一起看 YouTube，还可以使用直播模式和截图模式的模组。', '用來在遊戲內的螢幕上一起看 YouTube，還可以使用直播模式和截圖模式的模組。'],
+  ['紹介サイトを見る', 'See the Mod site', '查看介绍网站', '查看介紹網站'],
+  ['VoiceMC Mod の機能は、<a href="https://mod.vcmc.jp/" target="_blank" rel="noopener">紹介サイト</a>で詳しく紹介しています。', 'See the <a href="https://mod.vcmc.jp/" target="_blank" rel="noopener">Mod site</a> for everything VoiceMC Mod can do.', '<a href="https://mod.vcmc.jp/" target="_blank" rel="noopener">介绍网站</a>详细介绍了 VoiceMC Mod 的功能。', '<a href="https://mod.vcmc.jp/" target="_blank" rel="noopener">介紹網站</a>詳細介紹了 VoiceMC Mod 的功能。'],
   ['導入方法を見る', 'How to install', '查看安装方法', '查看安裝方式', '查看安裝方法'],
   ['Mac・Linux の人へ', 'For Mac and Linux users', '致 Mac・Linux 用户', '給 Mac・Linux 使用者'],
   ['VoiceMC Mod は Windows で動作を確認しています。Mac・Linux でも動くように作っていますが、まだ検証できていないため、不具合があるかもしれません。', 'The VoiceMC Mod has been tested on Windows. It is built to work on Mac and Linux too, but we haven’t been able to test it there yet, so there may be bugs.', 'VoiceMC Mod 已在 Windows 上确认可以运行。它也按照能在 Mac・Linux 上运行的方式制作，但尚未经过测试，可能存在问题。', 'VoiceMC Mod 已在 Windows 上確認可以運作。它也依照能在 Mac・Linux 上運作的方式製作，但尚未經過測試，可能會有問題。'],
